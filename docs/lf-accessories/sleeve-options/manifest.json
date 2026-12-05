@@ -1,0 +1,37 @@
+[
+  {
+    "number": "01",
+    "name": "Monogramme",
+    "file": "01-sleeve.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "number": "02",
+    "name": "Ivoire",
+    "file": "02-sleeve.png",
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "number": "03",
+    "name": "Relief",
+    "file": "03-sleeve.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "number": "04",
+    "name": "Générations",
+    "file": "04-sleeve.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "number": "05",
+    "name": "Héritage",
+    "file": "05-sleeve.png",
+    "width": 1671,
+    "height": 941
+  }
+]
